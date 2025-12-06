@@ -37,7 +37,7 @@ A curated list of official datasets used in this project:
 - SDSS DR12: http://skyserver.sdss.org/dr12/en/tools/crossid/crossid.aspx  
 - FRED (S&P, DXY): https://fred.stlouisfed.org/  
 - LHC Open Data: https://twiki.cern.ch/twiki/bin/view/AtlasPublic/ResultswithRun3Data 
-- Planck CMB: https://pla.esac.esa.int/  
+- Planck CMB: https://data.cmb-s4.org/planck_pr4.html  
 *(Full list in `external_sources/sources_raw_links.txt`.)*
 
 ---
