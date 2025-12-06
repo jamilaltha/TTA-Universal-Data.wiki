@@ -33,7 +33,7 @@ Contains:
 
 A curated list of official datasets used in this project:
 
-- SPARC: http://astroweb.cwru.edu/SPARC/SPARC_Lelli2016c_AllTables.tar.gz  
+- SPARC: https://astroweb.case.edu/SPARC/ 
 - SDSS DR12: http://skyserver.sdss.org/dr12/en/tools/crossid/crossid.aspx  
 - FRED (S&P, DXY): https://fred.stlouisfed.org/  
 - LHC Open Data: https://twiki.cern.ch/twiki/bin/view/AtlasPublic/ResultswithRun3Data 
