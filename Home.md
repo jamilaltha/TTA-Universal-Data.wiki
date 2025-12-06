@@ -36,7 +36,7 @@ A curated list of official datasets used in this project:
 - SPARC: http://astroweb.cwru.edu/SPARC/SPARC_Lelli2016c_AllTables.tar.gz  
 - SDSS DR12: http://skyserver.sdss.org/dr12/en/tools/crossid/crossid.aspx  
 - FRED (S&P, DXY): https://fred.stlouisfed.org/  
-- LHC Open Data: http://opendata.atlas.cern/release/2025  
+- LHC Open Data: https://twiki.cern.ch/twiki/bin/view/AtlasPublic/ResultswithRun3Data 
 - Planck CMB: https://pla.esac.esa.int/  
 *(Full list in `external_sources/sources_raw_links.txt`.)*
 
