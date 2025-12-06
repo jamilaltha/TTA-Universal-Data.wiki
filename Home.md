@@ -1,85 +1,116 @@
-# Welcome to the TTA-Universal-Data Wiki
+TTA-Universal-Data — Official Wiki
 
-This wiki documents the structure, methodology, and usage of the **TTA Universal Dataset**, a multi-domain scientific dataset designed for research on the TTA (Tejido Telaraña del Espacio-Tiempo) unified nodal framework.
+Welcome to the D10Z–TTA Universal Data Framework ecosystem, a project designed to unify astronomical and multidomain datasets into a modern, reproducible, scalable, and fully auditable format. This wiki serves as the official documentation for both the framework and the dataset, covering every level—from foundational concepts to advanced theory, scientific validation, and computational architecture.
 
-The dataset integrates:
+What is TTA-Universal-Data?
 
-- **Astrophysics:** SPARC rotational curves (real data)
-- **Astronomy:** SDSS DR12 spectroscopic sample
-- **Cosmology:** CMB (Planck, ACT, SPT), Cosmicflows-4, SH0ES
-- **High-energy physics:** LHC (ATLAS, CMS, ALICE, LHCb)
-- **Quantum computing:** IBM, Google, IonQ, Rigetti public dashboards
-- **Quantum cryptography (QKD):** Micius, QIA, IDQ
-- **Finance & markets:** S&P500, DXY, Forex majors, crypto
-- **AI & ML:** JSONL dataset ready for LLM ingestion and RAG pipelines
+TTA-Universal-Data is a computational and scientific stack that integrates three major components:
 
----
+1. Universal Dataset (JSONL, AI-Ready)
 
-## 📦 What is included in this repository?
+A standardized, cross-domain dataset that combines:
 
-### **1. TTA_UNIVERSAL_V01.jsonl**
-The main dataset, validated and unified.  
-Contains:
+SPARC (rotation curves)
 
-- SPARC (real data)
-- SDSS DR12 (real data)
-- Structured references to external scientific datasets
-- TTA domain annotations
-- IA-ready entries for ML training, vectorization, and retrieval
+SDSS (photometry, spectra)
 
----
+Cosmicflows
 
-## 🌐 External scientific data sources
+Optional cross-domain data
 
-A curated list of official datasets used in this project:
+Normalized and fully traceable transformations
 
-- SPARC: https://astroweb.case.edu/SPARC/ 
-- SDSS DR12: http://skyserver.sdss.org/dr12/en/tools/crossid/crossid.aspx  
-- FRED (S&P, DXY): https://fred.stlouisfed.org/  
-- LHC Open Data: https://twiki.cern.ch/twiki/bin/view/AtlasPublic/ResultswithRun3Data 
-- Planck CMB: https://data.cmb-s4.org/planck_pr4.html  
-*(Full list in `external_sources/sources_raw_links.txt`.)*
+The dataset is designed for use in:
 
----
+Machine Learning / AI
 
-## 📘 Documentation Sections
+Physical modeling
 
-Use the sidebar to navigate the pages:
+Scientific research
 
-- **Dataset Structure**  
-- **How to Use the JSONL**  
-- **SPARC Data Guide**  
-- **SDSS Data Guide**  
-- **External Data Sources**  
-- **TTA Mathematical Framework**  
-- **Releases & Zenodo DOIs**  
-- **Roadmap (v0.2 → v1.0)**  
+Validation pipelines
 
----
+2. D10Z–TTA Physical Framework
 
-## 🚀 Purpose of the Dataset
+A geometric–informational model that proposes:
 
-The dataset provides a unified scientific foundation for:
+an emergent metric,
 
-- Cross-domain modeling under the TTA nodal hypothesis  
-- Machine learning applications  
-- Multimodal AI ingestion  
-- Reproducible research with real data  
-- Public dataset archiving (GitHub + Zenodo DOI)
+alternative dynamic laws (Sahana Law, Isis Law, Φ-fields),
 
----
+falsifiable predictions,
 
-## 🧩 Status
+reconciliation with observational data without requiring dark matter or dark energy in the traditional sense.
 
-- Version: **v0.1.0**
-- DOI: *(pending Zenodo release)*  
-- Maintainer: **quantumd10z-ctrl**  
-- Contributions: via Pull Requests  
+3. Scientific Validation Suite
 
----
+A module providing tools to validate:
 
-## 🛠 Contribute
+SPARC rotation curves
 
-Feel free to open issues, request new data domains, or propose improvements to the Wiki and dataset structure.
+Hubble flow reconstruction
+
+Large-scale filamentary structures
+
+Comparisons between TTA, ΛCDM, and MOND
+
+All validations are implemented through reproducible notebooks and automated scripts.
+
+Project Objective
+
+The central mission of TTA-Universal-Data is to deliver a complete platform for:
+
+exploring novel physical formulations,
+
+confronting theoretical predictions with real data,
+
+experimenting with alternative models,
+
+enabling advanced research in cosmology, theoretical physics, and machine learning.
+
+TTA-Universal-Data is built as an open, modular, and scientifically auditable ecosystem.
+
+What You Will Find in This Wiki
+
+This wiki serves as the main documentation hub and includes:
+
+Detailed dataset description and model specifications
+
+Usage guides (Python, CLI, SDK)
+
+Full explanation of the D10Z–TTA framework
+
+Complete scientific validation pipelines
+
+Architecture and theoretical documentation
+
+Governance, coding standards, releases, and security policies
+
+Material to reproduce published results
+
+Each section is designed for fast onboarding and professional research workflows.
+
+Who Should Use This Project?
+
+This framework is intended for:
+
+theoretical physicists
+
+astrophysicists and cosmologists
+
+AI and ML researchers
+
+universities and research laboratories
+
+data science teams
+
+developers working on hybrid ML + physics models
+
+anyone interested in alternative physical models and AI-ready scientific datasets
+
+License and Usage
+
+The ecosystem is released under the CHLL-D10Z License (Cosmic Humanitarian Liberation License).
+See the page “Licensing & Attribution” for full usage terms and legal details.
 
 
