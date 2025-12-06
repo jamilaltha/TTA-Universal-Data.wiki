@@ -253,3 +253,113 @@ environment_label | string | Cluster / void / field classification
 <!--EndFragment-->
 </body>
 </html>
+Estructura del conjunto de datos
+
+Esta página describe la estructura interna del archivo TTA_UNIVERSAL_V01.jsonl, el modelo de datos aplicado y las convenciones adoptadas para garantizar la reproducibilidad científica, la trazabilidad y la compatibilidad con herramientas de análisis.
+
+Formato del archivo
+El conjunto de datos está construido en Líneas JSON (JSONL). Cada línea del archivo representa un registro autocontenido en formato JSON.
+
+Características principales:
+
+No existe un objeto raíz.
+
+No hay matrices globales.
+
+Cada línea puede procesarse de manera independiente.
+
+Es compatible con ductos masivos, ingestión LLM, RAG y sistemas distribuidos.
+
+Estructura general de un registro
+Cada entrada debe seguir esta estructura mínima:
+
+{ "domain": "STRING", "source_type": "STRING", "source_path": "STRING o null", "external_links": ["LISTA de URL"], "data": { "CONTENT si corresponde" }, "notes": "STRING si corresponde" }
+
+Definición de campos de dominio
+Categoría científica del registro. Ejemplos:
+
+SPARC
+
+SDSS
+
+LHC
+
+CMB
+
+FOREX
+
+COSMOLOGÍA
+
+CUÁNTICO
+
+QKD
+
+tipo_de_fuente
+
+Indica el origen del dato:
+
+local_raw — datos reales incluidos en el repositorio
+
+external_link — referencias a conjuntos de datos oficiales alojados externamente
+
+ruta_de_origen
+
+Ruta interna del archivo local utilizado. Se aplica únicamente para dominios con datos reales incluidos en el repositorio.
+
+enlaces externos
+
+Lista de URL oficiales verificadas que corresponden al dataset base.
+
+datos
+
+Contenido específico del registro. Este campo solo existe en dominios con datos reales (por ejemplo, SPARC y SDSS).
+
+notas
+
+Campo opcional para información adicional, contexto o instrucciones.
+
+Dominios incluidos en la versión actual Dominios con datos reales integrados
+SPARC
+
+SDSS
+
+Dominios referenciados mediante fuentes externas
+
+FOREX
+
+FINANZAS
+
+CMB
+
+LHC
+
+CUÁNTICO
+
+QKD
+
+COSMOLOGÍA
+
+Control de calidad aplicado
+Verificación de que todos los registros contienen el campo obligatorio dominio.
+
+Confirmación de que no existen líneas duplicadas.
+
+Validación de JSON correcto en cada línea.
+
+Homogeneización de URL externas y estructura interna.
+
+Auditoría del archivo final sin inconsistencias.
+
+Alcances del conjunto de datos
+Congestión compatible en LLM.
+
+Base para análisis multidominio.
+
+Diseñado para integración con Zenodo (DOI).
+
+Orientado a reproducibilidad científica y trazabilidad interdominio.
+
+Versionado
+Versión actual: v0.1.0
+
+Estructura estable para futuras extensiones (v0.2, v1.0).
