@@ -1,101 +1,73 @@
-1. Títulos
+# D10Z / TTA-Universal-Data Wiki
 
-Use formato:
+## 📘 INTRODUCTION
+- [[Home]]
+- [[¿Qué-es-TTA-Universal-Data?]]
+- [[Descripción-general-del-marco-TTA]]
+- [[Marco-Informativo-Unificado-(UIF):-Definición-Formal]]
+- [[Ecuaciones-básicas-y-física]]
+- [[Hoja-de-ruta-y-visión]]
 
-Title Case — Conciso, Científico, Claro
+## 📂 DATA LAYER
+- [[Estándares-de-datos-multidominio]]
+- [[Especificación-del-modelo-de-datos]]
+- [[Estructura-del-conjunto-de-datos]]
+- [[Diccionario-campo-por-campo]]
+- [[Linaje-de-datos-y-licencias]]
+- [[Citando-el-conjunto-de-datos]]
+- [[Integración-SDSS]]
+- [[Documentación-de-datos-SPARC]]
+- [[Política-de-versiones-del-conjunto-de-datos]]
 
-Ejemplo correcto:
-UIF Implementation Architecture (Code Structure, Modules, Pipelines)
+## 🧰 USING THE DATASET
+- [[Cómo-utilizar-el-conjunto-de-datos]]
+- [[Cómo-utilizar-el-conjunto-de-datos-(Python-y-CLI)]]
+- [[Referencia-de-API-(Python-y-CLI)]]
 
-Ejemplo incorrecto:
-uif architecture pipeline code stuff
+## 🧱 ARCHITECTURE
+- [[Descripción-general-de-la-arquitectura]]
+- [[Descripción-general-de-la-estructura-de-archivos]]
+- [[Arquitectura-de-implementación-de-UIF]]
+- [[Operadores-y-algoritmos-matemáticos-en-UIF]]
+- [[Estándares-de-visualización-UIF]]
 
-2. Apertura de cada página
+## 🧬 DOMAIN MODULES
+- [[Descripción-general-del-módulo-de-dominio-(COSMO-CRYPTO-ADN-NEURO-ML)]]
+- [[Descripción-general-del-módulo-D10Z‐CRYPTO]]
+- [[Descripción-general-del-módulo-D10Z‐ADN]]
+- [[Descripción-general-del-módulo-D10Z-NEURO]]
+- [[Descripción-general-del-módulo-D10Z-ML-(aprendizaje-automático-informativo)]]
+- [[Descripción-general-del-modelo-D10Z–TTA]]
 
-Cada página debe iniciar con:
+## ⚙️ UIF FRAMEWORK & LAWS
+- [[Leyes:-Sahana,-Isis-y-Campos-Φ]]
+- [[Patrones-de-diseño-basados-UIF]]
+- [[Descripción-general-del-motor-de-conciliación]]
 
-2–3 líneas de resumen
+## 🔬 VALIDATION SUITE
+- [[Descripción-general-del-marco-de-validación]]
+- [[Canalización-de-validación]]
+- [[Validación-de-la-curva-de-rotación-SPARC]]
+- [[Validación-del-flujo-de-Hubble]]
+- [[Validación-de-la-estructura-del-filamento]]
+- [[Guía-completa-de-la-suite-de-validación]]
 
-propósito de la página
+## 🔐 SECURITY & GOVERNANCE
+- [[Seguridad,-ética-y-gobernanza-para-UIF-y-D10Z]]
+- [[Directrices-de-seguridad-e-integridad]]
+- [[Gobernanza-y-gestión-de-versiones]]
+- [[Licencias-y-attribución]]
 
-alcance
+## 🌐 COMMUNITY
+- [[Guía-de-contribución]]
+- [[Pautas-de-contribución]]
+- [[Plantilla-de-notas-de-la-versión]]
+- [[Fuentes-externas]]
+- [[Atribución-de-fuentes-externas]]
+- [[Preguntas-frecuentes-y-soporte]]
 
-a quién va dirigida
+## 📚 TUTORIALS
+- [[Tutoriales-de-usuario-(Principiante-→-Avanzado)]]
 
-3. Estructura interna basada en secciones
-
-Orden recomendado:
-
-Overview
-
-Concepts / Foundations
-
-Architecture / Methods
-
-Implementation
-
-Examples
-
-References / Notes
-
-4. Tablas
-
-Usar formato limpio de Markdown:
-
-| Field | Description | Type |
-|-------|-------------|------|
-
-5. Código
-
-Siempre con:
-
-# Example (UIF Graph)
-from d10z.core.graph import build_graph
-
-
-Nunca texto plano sin formato.
-
-6. Visuales
-
-Cuando aplique:
-
-diagramas ASCII
-
-texto estructurado
-
-separadores claros
-
-7. Naming de páginas
-
-Formato:
-
-Descripción-general-del-módulo-D10Z-ADN
-
-Operadores-y-algoritmos-matemáticos-en-UIF
-
-Evitar espacios y caracteres sin escapado.
-
-8. Tono
-
-técnico
-
-académico
-
-corporativo
-
-directo
-
-Sin adornos innecesarios.
-
-9. Longitud recomendada
-
-1–3 pantallas por página.
-Páginas muy largas → dividir.
-
-10. Cross-linking
-
-Cada vez que se mencione un concepto que tiene página propia, enlazarlo:
-
-Ejemplo:
-“Consulte UIF Implementation Architecture
-”
+## 📦 ARCHIVING / DOI
+- [[Integración-DOI-de-Zenodo]]
